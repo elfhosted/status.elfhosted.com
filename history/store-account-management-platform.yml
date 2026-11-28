@@ -1,7 +1,7 @@
 url: https://store.elfhosted.com/wp-json/wc/store/v1/products?per_page=1
-status: down
-code: 403
-responseTime: 29
-lastUpdated: 2026-11-28T17:36:57.347Z
+status: up
+code: 200
+responseTime: 2189
+lastUpdated: 2026-11-28T17:40:44.125Z
 startTime: 2025-06-27T05:03:08.014Z
 generator: Upptime <https://github.com/upptime/upptime>
