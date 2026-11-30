@@ -206,22 +206,11 @@ sites:
     - funkypenguin
     expectedStatusCodes:
       - 200
-  # The store's Cloudflare edge answers some GitHub runner IPs with a 403 in
-  # about 20 ms, even with a User-Agent. That hit the homepage and, despite
-  # earlier hopes, the /wp-json/wc/store/ Store API too, so the check flapped
-  # down without the store ever being down. The OIDC endpoints skip the WAF
-  # (authentik must always reach them), and the discovery document is built
-  # by PHP on every request, so it proves WordPress and its database answer,
-  # and that store SSO logins can start.
-  - name: Store / Account Management Platform
-    url: https://store.elfhosted.com/.well-known/openid-configuration
-    __dangerous__body_down_if_text_missing: '"issuer"'
-    headers:
-      - "User-Agent: Mozilla/5.0 (compatible; ElfHosted-Upptime/1.0; +https://status.elfhosted.com)"
-    expectedStatusCodes:
-      - 200
-    assignees:
-      - funkypenguin
+  # No store monitor for now (2026-11-30). The store's Cloudflare edge answers
+  # some GitHub runner IPs with a 403 in ~25 ms on every path tried (homepage,
+  # Store API, OIDC discovery), so the check alarmed while the store was up.
+  # Re-add it once a Cloudflare skip rule covers this check, or monitor the
+  # store from a cluster IP instead.
   - name: Stremio Rating Aggregator Addon
     url: https://rating-aggregator.elfhosted.com
     maxResponseTime: 5000
