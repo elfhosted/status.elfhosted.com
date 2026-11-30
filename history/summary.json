@@ -756,30 +756,6 @@
     "dailyMinutesDown": {}
   },
   {
-    "name": "Store / Account Management Platform",
-    "url": "https://store.elfhosted.com/.well-known/openid-configuration",
-    "icon": "https://icons.duckduckgo.com/ip3/store.elfhosted.com.ico",
-    "slug": "store-account-management-platform",
-    "status": "up",
-    "uptime": "99.95%",
-    "uptimeDay": "94.96%",
-    "uptimeWeek": "96.05%",
-    "uptimeMonth": "99.09%",
-    "uptimeYear": "99.92%",
-    "time": 1150,
-    "timeDay": 1778,
-    "timeWeek": 2781,
-    "timeMonth": 2004,
-    "timeYear": 1201,
-    "dailyMinutesDown": {
-      "2026-11-26": 50,
-      "2026-11-27": 114,
-      "2026-11-28": 94,
-      "2026-11-29": 76,
-      "2026-11-30": 69
-    }
-  },
-  {
     "name": "Stremio Rating Aggregator Addon",
     "url": "https://rating-aggregator.elfhosted.com",
     "icon": "https://icons.duckduckgo.com/ip3/rating-aggregator.elfhosted.com.ico",
