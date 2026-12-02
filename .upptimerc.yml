@@ -164,22 +164,8 @@ sites:
     - funkypenguin
     expectedStatusCodes:
       - 200                  
-  - name: Speed Test Endpoint US-PA
-    url: https://speed-backend.elfhosted.party/empty.php
-    maxResponseTime: 5000
-    assignees:
-    - funkypenguin
-    expectedStatusCodes:
-      - 200
   - name: Speed Test Endpoint AU
     url: https://speed-backend.elfhosted.surf/empty.php
-    maxResponseTime: 5000
-    assignees:
-    - funkypenguin
-    expectedStatusCodes:
-      - 200
-  - name: Speed Test Endpoint US-WA
-    url: https://speed-backend.elfhosted.cc/empty.php
     maxResponseTime: 5000
     assignees:
     - funkypenguin
