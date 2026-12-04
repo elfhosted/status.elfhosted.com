@@ -938,15 +938,15 @@
     "url": "https://video.elfhosted.com",
     "icon": "https://icons.duckduckgo.com/ip3/video.elfhosted.com.ico",
     "slug": "video-hosting-platform",
-    "status": "down",
-    "uptime": "99.44%",
-    "uptimeDay": "99.55%",
-    "uptimeWeek": "99.86%",
-    "uptimeMonth": "99.94%",
+    "status": "up",
+    "uptime": "99.43%",
+    "uptimeDay": "99.34%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.93%",
     "uptimeYear": "99.86%",
     "time": 589,
-    "timeDay": 513,
-    "timeWeek": 574,
+    "timeDay": 536,
+    "timeWeek": 577,
     "timeMonth": 620,
     "timeYear": 602,
     "dailyMinutesDown": {
@@ -976,7 +976,7 @@
       "2026-11-27": 5,
       "2026-12-02": 3,
       "2026-12-03": 5,
-      "2026-12-04": 2
+      "2026-12-04": 5
     }
   },
   {
