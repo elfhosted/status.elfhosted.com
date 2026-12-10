@@ -1,7 +1,7 @@
 url: https://speed-backend.elfhosted.surf/empty.php
-status: degraded
+status: up
 code: 200
-responseTime: 20107
-lastUpdated: 2026-12-10T11:00:47.435Z
+responseTime: 846
+lastUpdated: 2026-12-10T11:03:28.408Z
 startTime: 2026-07-11T23:55:16.826Z
 generator: Upptime <https://github.com/upptime/upptime>
