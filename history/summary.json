@@ -336,17 +336,17 @@
     "url": "$JACKETTIO_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "jackettio-stremio-addon",
-    "status": "down",
+    "status": "up",
     "uptime": "99.64%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.92%",
+    "uptimeDay": "99.79%",
+    "uptimeWeek": "99.90%",
     "uptimeMonth": "99.94%",
     "uptimeYear": "99.48%",
-    "time": 3267,
-    "timeDay": 1155,
-    "timeWeek": 5905,
-    "timeMonth": 4962,
-    "timeYear": 3533,
+    "time": 3287,
+    "timeDay": 11264,
+    "timeWeek": 7624,
+    "timeMonth": 5406,
+    "timeYear": 3554,
     "dailyMinutesDown": {
       "2026-03-21": 20,
       "2026-03-22": 242,
@@ -402,7 +402,7 @@
       "2026-11-14": 4,
       "2026-11-15": 12,
       "2026-12-05": 7,
-      "2026-12-11": 1
+      "2026-12-11": 3
     }
   },
   {
