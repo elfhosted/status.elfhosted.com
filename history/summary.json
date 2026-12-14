@@ -232,17 +232,17 @@
     "url": "https://mcp.elfhosted.com/mcp",
     "icon": "https://icons.duckduckgo.com/ip3/mcp.elfhosted.com.ico",
     "slug": "elf-hosted-mcp",
-    "status": "down",
-    "uptime": "99.54%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.49%",
-    "uptimeYear": "99.54%",
-    "time": 2023,
-    "timeDay": 1740,
-    "timeWeek": 1874,
-    "timeMonth": 1813,
-    "timeYear": 2023,
+    "status": "up",
+    "uptime": "99.50%",
+    "uptimeDay": "98.30%",
+    "uptimeWeek": "99.73%",
+    "uptimeMonth": "99.43%",
+    "uptimeYear": "99.50%",
+    "time": 2066,
+    "timeDay": 3080,
+    "timeWeek": 2227,
+    "timeMonth": 1883,
+    "timeYear": 2066,
     "dailyMinutesDown": {
       "2026-11-04": 6,
       "2026-11-05": 21,
@@ -253,7 +253,7 @@
       "2026-11-26": 4,
       "2026-11-27": 5,
       "2026-12-11": 3,
-      "2026-12-14": 1
+      "2026-12-14": 25
     }
   },
   {
