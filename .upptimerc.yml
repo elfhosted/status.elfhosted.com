@@ -218,6 +218,13 @@ sites:
     - funkypenguin
     expectedStatusCodes:
       - 200
+  - name: StreamBridge Stremio Addon
+    url: https://streambridge.elfhosted.com/configure
+    maxResponseTime: 5000
+    assignees:
+    - funkypenguin
+    expectedStatusCodes:
+      - 200
   - name: Stremio Submaker Addon
     url: https://submaker.elfhosted.com
     maxResponseTime: 5000
