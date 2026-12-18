@@ -671,19 +671,19 @@
     "url": "https://speed-backend.elfhosted.beer/empty.php",
     "icon": "https://icons.duckduckgo.com/ip3/speed-backend.elfhosted.beer.ico",
     "slug": "speed-test-endpoint-us-or",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "99.75%",
+    "uptimeWeek": "99.96%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.99%",
-    "time": 369,
-    "timeDay": 422,
-    "timeWeek": 320,
-    "timeMonth": 369,
-    "timeYear": 369,
+    "time": 357,
+    "timeDay": 245,
+    "timeWeek": 292,
+    "timeMonth": 357,
+    "timeYear": 357,
     "dailyMinutesDown": {
-      "2026-12-18": 2
+      "2026-12-18": 4
     }
   },
   {
