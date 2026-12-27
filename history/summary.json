@@ -340,19 +340,19 @@
     "url": "$JACKETTIO_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "jackettio-stremio-addon",
-    "status": "up",
-    "uptime": "99.66%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.80%",
-    "uptimeMonth": "99.92%",
-    "uptimeYear": "99.49%",
+    "status": "down",
+    "uptime": "99.67%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.79%",
+    "uptimeMonth": "99.91%",
+    "uptimeYear": "99.50%",
     "time": 3372,
     "timeDay": 1082,
     "timeWeek": 7119,
     "timeMonth": 5076,
     "timeYear": 3648,
     "dailyMinutesDown": {
-      "2026-03-22": 165,
+      "2026-03-22": 118,
       "2026-03-23": 55,
       "2026-03-24": 79,
       "2026-03-25": 29,
@@ -408,7 +408,8 @@
       "2026-12-11": 3,
       "2026-12-14": 8,
       "2026-12-23": 6,
-      "2026-12-24": 14
+      "2026-12-24": 14,
+      "2026-12-27": 1
     }
   },
   {
@@ -846,7 +847,7 @@
     "timeDay": 648,
     "timeWeek": 796,
     "timeMonth": 756,
-    "timeYear": 1870,
+    "timeYear": 1871,
     "dailyMinutesDown": {
       "2026-06-29": 31,
       "2026-06-30": 47,
@@ -964,10 +965,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/video.elfhosted.com.ico",
     "slug": "video-hosting-platform",
     "status": "down",
-    "uptime": "99.46%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.92%",
+    "uptime": "99.45%",
+    "uptimeDay": "98.31%",
+    "uptimeWeek": "99.76%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "99.85%",
     "time": 592,
     "timeDay": 411,
@@ -1004,7 +1005,7 @@
       "2026-12-04": 5,
       "2026-12-08": 9,
       "2026-12-09": 10,
-      "2026-12-27": 2
+      "2026-12-27": 24
     }
   },
   {
