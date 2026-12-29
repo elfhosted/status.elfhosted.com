@@ -35,13 +35,6 @@ sites:
     - funkypenguin
     expectedStatusCodes:
       - 200
-  - name: Debrid.News
-    url: https://debrid.news
-    maxResponseTime: 5000
-    assignees:
-    - funkypenguin
-    expectedStatusCodes:
-      - 200
   - name: Demo - Storyteller
     url: https://demo-storyteller.elfhosted.com
     maxResponseTime: 5000
