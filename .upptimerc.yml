@@ -48,6 +48,26 @@ sites:
     - funkypenguin
     expectedStatusCodes:
       - 200
+  - name: ElfHosted AI
+    url: https://elfhosted.ai/storyteller
+    maxResponseTime: 5000
+    assignees:
+    - funkypenguin
+    expectedStatusCodes:
+      - 200
+  # The key is made up on purpose. The API can only refuse it with this message
+  # after looking it up, so the check fails if the API or its database is down.
+  # (/healthz answers 200 without the database.)
+  - name: ElfHosted AI - Audiobook alignment
+    url: https://api.elfhosted.ai/align/v1/account
+    headers:
+      - "Authorization: Bearer status-check-not-a-real-key"
+    __dangerous__body_down_if_text_missing: The API key is not valid
+    maxResponseTime: 5000
+    assignees:
+    - funkypenguin
+    expectedStatusCodes:
+      - 401
   # The MCP servers answer 200 even when a tool fails (the failure is in the
   # JSON-RPC result), so each check calls a real tool and looks for text only
   # a working answer carries. This one reads the store catalogue.
