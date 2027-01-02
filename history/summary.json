@@ -133,16 +133,16 @@
     "url": "https://demo-storyteller.elfhosted.com",
     "icon": "https://icons.duckduckgo.com/ip3/demo-storyteller.elfhosted.com.ico",
     "slug": "demo-storyteller",
-    "status": "down",
+    "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.30%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.93%",
     "time": 1441,
-    "timeDay": 838,
-    "timeWeek": 1029,
-    "timeMonth": 1203,
+    "timeDay": 967,
+    "timeWeek": 1075,
+    "timeMonth": 1211,
     "timeYear": 1659,
     "dailyMinutesDown": {
       "2026-01-19": 15,
@@ -158,7 +158,7 @@
       "2026-10-19": 5,
       "2026-11-03": 72,
       "2026-11-04": 6,
-      "2027-01-02": 1
+      "2027-01-02": 10
     }
   },
   {
