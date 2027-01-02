@@ -1,7 +1,7 @@
 url: https://tmdb.elfhosted.com/configure
-status: degraded
+status: up
 code: 200
-responseTime: 39831
-lastUpdated: 2027-01-02T17:11:14.884Z
+responseTime: 398
+lastUpdated: 2027-01-02T17:16:40.745Z
 startTime: 2025-06-27T05:03:03.416Z
 generator: Upptime <https://github.com/upptime/upptime>
