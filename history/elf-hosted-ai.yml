@@ -1,7 +1,7 @@
 url: https://elfhosted.ai/storyteller
-status: up
-code: 200
-responseTime: 672
-lastUpdated: 2027-01-01T23:06:22.918Z
+status: down
+code: 502
+responseTime: 456
+lastUpdated: 2027-01-02T01:29:17.186Z
 startTime: 2027-01-01T09:06:48.859Z
 generator: Upptime <https://github.com/upptime/upptime>
