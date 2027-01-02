@@ -1,7 +1,7 @@
 url: https://toast-translator.elfhosted.com
-status: degraded
+status: up
 code: 200
-responseTime: 20095
-lastUpdated: 2027-01-02T17:12:29.282Z
+responseTime: 750
+lastUpdated: 2027-01-02T17:16:44.788Z
 startTime: 2026-02-03T00:36:27.999Z
 generator: Upptime <https://github.com/upptime/upptime>
