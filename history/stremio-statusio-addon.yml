@@ -1,7 +1,7 @@
 url: https://statusio.elfhosted.com
-status: degraded
+status: up
 code: 200
-responseTime: 40022
-lastUpdated: 2027-01-02T18:02:38.105Z
+responseTime: 813
+lastUpdated: 2027-01-02T18:37:50.655Z
 startTime: 2025-11-14T11:07:46.388Z
 generator: Upptime <https://github.com/upptime/upptime>
