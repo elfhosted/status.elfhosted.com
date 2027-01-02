@@ -1,7 +1,7 @@
 url: https://streambridge.elfhosted.com/configure
-status: up
+status: degraded
 code: 200
-responseTime: 1231
-lastUpdated: 2027-01-02T16:12:55.747Z
+responseTime: 20309
+lastUpdated: 2027-01-02T16:39:15.173Z
 startTime: 2026-12-15T23:32:26.406Z
 generator: Upptime <https://github.com/upptime/upptime>
