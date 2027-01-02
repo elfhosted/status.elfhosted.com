@@ -952,18 +952,20 @@
     "url": "https://youtubio.elfhosted.com/",
     "icon": "https://icons.duckduckgo.com/ip3/youtubio.elfhosted.com.ico",
     "slug": "you-tubio-stremio-addon",
-    "status": "up",
+    "status": "down",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 886,
-    "timeDay": 768,
-    "timeWeek": 834,
-    "timeMonth": 856,
-    "timeYear": 892,
-    "dailyMinutesDown": {}
+    "time": 885,
+    "timeDay": 614,
+    "timeWeek": 758,
+    "timeMonth": 835,
+    "timeYear": 890,
+    "dailyMinutesDown": {
+      "2027-01-02": 1
+    }
   },
   {
     "name": "Zyclops",
