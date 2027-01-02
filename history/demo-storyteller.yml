@@ -1,7 +1,7 @@
 url: https://demo-storyteller.elfhosted.com
-status: up
+status: degraded
 code: 200
-responseTime: 814
-lastUpdated: 2027-01-02T18:37:27.550Z
+responseTime: 40295
+lastUpdated: 2027-01-02T18:59:34.001Z
 startTime: 2025-09-10T06:56:53.803Z
 generator: Upptime <https://github.com/upptime/upptime>
