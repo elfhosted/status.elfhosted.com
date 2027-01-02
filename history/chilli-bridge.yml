@@ -1,7 +1,7 @@
 url: https://chillibridge.elfhosted.com
-status: up
+status: degraded
 code: 200
-responseTime: 940
-lastUpdated: 2027-01-02T16:46:14.807Z
+responseTime: 19707
+lastUpdated: 2027-01-02T16:53:40.851Z
 startTime: 2026-01-01T02:35:56.502Z
 generator: Upptime <https://github.com/upptime/upptime>
