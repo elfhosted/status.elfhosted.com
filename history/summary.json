@@ -166,18 +166,20 @@
     "url": "https://elfhosted.ai/storyteller",
     "icon": "https://icons.duckduckgo.com/ip3/elfhosted.ai.ico",
     "slug": "elf-hosted-ai",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 747,
-    "timeDay": 747,
-    "timeWeek": 747,
-    "timeMonth": 747,
-    "timeYear": 747,
-    "dailyMinutesDown": {}
+    "status": "down",
+    "uptime": "99.93%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.93%",
+    "uptimeYear": "99.93%",
+    "time": 674,
+    "timeDay": 674,
+    "timeWeek": 674,
+    "timeMonth": 674,
+    "timeYear": 674,
+    "dailyMinutesDown": {
+      "2027-01-02": 1
+    }
   },
   {
     "name": "ElfHosted AI - Audiobook alignment",
@@ -952,19 +954,19 @@
     "url": "https://youtubio.elfhosted.com/",
     "icon": "https://icons.duckduckgo.com/ip3/youtubio.elfhosted.com.ico",
     "slug": "you-tubio-stremio-addon",
-    "status": "down",
+    "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.73%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 885,
-    "timeDay": 614,
-    "timeWeek": 758,
-    "timeMonth": 835,
-    "timeYear": 890,
+    "timeDay": 628,
+    "timeWeek": 751,
+    "timeMonth": 831,
+    "timeYear": 889,
     "dailyMinutesDown": {
-      "2027-01-02": 1
+      "2027-01-02": 4
     }
   },
   {
